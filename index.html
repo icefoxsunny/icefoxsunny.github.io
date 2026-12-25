@@ -20,6 +20,13 @@
   .game p { margin:0 0 14px; color:var(--muted); line-height:1.5; }
   .btn { display:inline-block; background:linear-gradient(180deg,#ff6fc8,var(--pink)); color:#fff; text-decoration:none; font-weight:700; padding:10px 18px; border-radius:999px; }
   .soon { margin-top:18px; text-align:center; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .mini { display:flex; gap:14px; align-items:center; background:rgba(27,16,80,.75); border:2px solid #3a2c88; border-radius:18px; padding:14px; }
+  .ico { width:64px; height:64px; border-radius:16px; flex:none; }
+  .mini h4 { margin:0 0 4px; font-size:16px; color:#fff; }
+  .mini p { margin:0 0 8px; color:var(--muted); font-size:14px; line-height:1.4; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; color:#0d0628; background:var(--gold); border-radius:999px; padding:3px 10px; }
+  @media (max-width:640px) { .grid { grid-template-columns:1fr; } }
   footer { margin-top:48px; padding-top:20px; border-top:1px solid #2d2070; color:var(--muted); font-size:14px; text-align:center; line-height:1.9; }
   footer a { color:#9fdcff; }
   @media (max-width:560px) { .game { flex-direction:column; text-align:center; } .logo { font-size:34px; } }
@@ -42,7 +49,15 @@
           <a class="btn" href="https://play.google.com/store/apps/details?id=com.sunny.cubecrush">Get it on Google Play</a>
         </div>
       </div>
-      <p class="soon">More games coming soon!</p>
+
+      <h2 style="margin-top:34px">Coming soon</h2>
+      <div class="grid">
+        <div class="mini"><img class="ico" src="glow-pour.png" alt="Glow Pour icon"><div><h4>Glow Pour: Water Sort Puzzle</h4><p>Pour and sort the glowing colours into matching tubes.</p><span class="badge">Coming soon on Google Play</span></div></div>
+        <div class="mini"><img class="ico" src="neon-knots.png" alt="Neon Knots icon"><div><h4>Neon Knots: Untangle Arrows</h4><p>Untangle the glowing neon arrows and clear every board.</p><span class="badge">Coming soon on Google Play</span></div></div>
+        <div class="mini"><img class="ico" src="ludo-dhamaka.png" alt="Ludo Dhamaka icon"><div><h4>Ludo Dhamaka</h4><p>Classic Ludo fun to play with friends and family.</p><span class="badge">Coming soon on Google Play</span></div></div>
+        <div class="mini"><img class="ico" src="tokri-master.png" alt="Tokri Master icon"><div><h4>Tokri Master: Fruit Catch</h4><p>Move your basket and catch the falling fruits.</p><span class="badge">Coming soon on Google Play</span></div></div>
+        <div class="mini"><img class="ico" src="roz-jaap.png" alt="Roz Jaap icon"><div><h4>Roz Jaap: Mala Counter</h4><p>A simple mala counter for your daily jaap.</p><span class="badge">Coming soon on Google Play</span></div></div>
+      </div>
     </main>
 
     <footer>
